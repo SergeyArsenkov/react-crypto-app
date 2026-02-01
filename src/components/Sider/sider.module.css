@@ -1,0 +1,44 @@
+.siderStyle {
+	padding: 1rem;
+	background: #0f172a;
+	overflow-y: auto;
+	border-right: 1px solid rgba(255, 255, 255, 0.281);
+	color: #e5e7eb;
+}
+
+.siderStyle :global(.ant-card) {
+	background: #020617;
+	border-radius: 12px;
+	transition:
+		transform 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.siderStyle :global(.ant-card:hover) {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 24px rgba(255, 255, 255, 0.281);
+}
+
+.siderStyle :global(.ant-statistic-title) {
+	color: #94a3b8;
+	font-size: 0.85rem;
+}
+
+.siderStyle :global(.ant-statistic-content) {
+	font-weight: 600;
+}
+
+.siderStyle :global(.ant-list-item) {
+	padding: 6px 0;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.siderStyle :global(.ant-list-item span:first-child) {
+	color: #94a3b8;
+	font-size: 0.85rem;
+}
+
+.siderStyle :global(.ant-tag) {
+	border-radius: 6px;
+	font-weight: 500;
+}

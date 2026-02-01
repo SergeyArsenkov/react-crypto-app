@@ -1,0 +1,7 @@
+.contentStyle {
+	text-align: center;
+	min-height: calc(100vh - 60px);
+	line-height: 120px;
+	color: white;
+	background: #0f172a;
+}
